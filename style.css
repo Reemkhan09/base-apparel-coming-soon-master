@@ -1,0 +1,266 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    width: 100%;
+    min-height: 100vh;
+    background-color: black;
+    overflow: hidden;
+}
+
+.main-container{
+    max-width: 1300px;
+  
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    background-color: hsl(0, 100%, 98%);
+}
+.logo{
+    position: absolute;
+    top: 2rem;
+    left: 14rem;
+}
+
+.left{
+
+    width: 55%;
+    height: 100%;
+    display: flex;
+margin-top: 2rem;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 3.5rem 8rem;
+} 
+      
+.text{
+    margin-top: 4rem;
+}
+
+.left h1{
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 600;
+    font-family: "Josefin Sans", sans-serif;
+    line-height: 1.3;
+    letter-spacing: 0.5rem;
+    text-transform: uppercase;
+    color: hsl(0, 6%, 24%);
+}
+h1 span{
+    color: hsl(0, 74%, 74%);
+    font-weight: 300;
+}
+
+.left p{
+    width: 100%;
+    max-width: 450px;
+    line-height: 1.7;
+    color: hsl(0, 74%, 74%);
+    font-size: clamp(0.9rem, 2vw, 1rem);
+    font-family: "Josefin Sans", sans-serif;
+}
+
+.btn-container{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 450px;
+    position: relative;
+    margin-top: 1rem;
+}
+
+.email-input{
+    width: 100%;
+    padding: 1rem 1.5rem;
+    outline: none;
+    border: 1px solid hsl(0, 36%, 70%);
+    background-color: transparent;
+    color: hsl(0, 74%, 74%);
+    border-radius: 30px;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 1rem;
+}
+
+.email-input::placeholder{
+    color: hsl(0, 36%, 70%);
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 1rem;
+}
+
+.btn{
+    position: absolute;
+    right: 0;
+    width: 80px;
+    height: 50px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #f5a9a9 0%, #f07575 100%);
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 10px rgba(240, 117, 117, 0.3);
+    cursor: pointer;
+}
+
+.btn:hover{
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(240, 117, 117, 0.4);
+}
+.error-msg{
+    display: none;
+    font-size: 0.875rem;
+    text-align: center;
+}
+
+.right{
+    width: 45%;
+    height: 100%;
+}
+
+.right img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Tablet styles */
+@media screen and (max-width: 1024px){
+    .left{
+        padding: 3rem 5rem;
+    }
+    
+    .left h1{
+        font-size: 3rem;
+        letter-spacing: 0.4rem;
+    }
+    .logo{
+        left: 4rem;
+        top: 2rem;
+    }
+    .right{
+      
+      width: 45%;
+      height: 100vh;
+
+    }
+    .right img{
+        width:100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+@media screen and (max-width: 768px){
+    .main-container{
+        width: 70%;
+        min-height: 100vh;
+        margin: 0 auto;
+        flex-direction: column;
+       height: 100%;
+    }
+    
+    .left{
+        width: 100%;
+        padding: 0 1rem;
+        order: 3;
+    }
+    
+    .logo{
+    order: 1;
+    width: 100%;
+    height: 50px;
+    top:2%;
+    left: 17%;
+   
+    }
+    .logo img{
+        width: 90px;
+        height: 25px;
+    }
+    
+   
+    
+    .right{
+        width: 100%;
+        order: 2;
+        height: 240px;
+        margin-top: 4rem;
+    }
+    
+    .right img{
+        content: url('./images/hero-mobile.jpg');
+        margin: 0 auto;
+        object-fit: cover;
+        object-position: top center;
+    }
+    
+    .text{
+        margin-top: .5rem;
+        text-align: center;
+    }
+    .text h1{
+        font-size: 2rem;
+        letter-spacing: 0.4rem;
+    }
+    .left p{
+        width: 95%;
+        max-width: 100%;
+        text-align: center;
+        margin: 0 auto;
+    }
+    
+    .btn-container{
+        max-width: 80%;
+        margin: 1rem auto;
+    }
+}
+
+/* Mobile styles */
+@media screen and (max-width: 480px){
+    .left{
+        padding: 0 1.5rem;
+    }
+  
+    
+    .left h1{
+        font-size: 2.2rem;
+        letter-spacing: 0.3rem;
+    }
+    
+    .text{
+        margin-top: 1rem;
+    }
+
+    .left p{
+        width: 90%;
+        margin-top: -1rem;
+    }
+    
+    .right{
+        height: 250px;
+        margin-top: 3rem;
+    }
+    
+    .email-input{
+        padding: 0.8rem 1rem;
+    }
+    
+    .btn{
+        width: 50px;
+        height: 45px;
+    }
+}
+/* 
+@media screen and (max-width: 375px){
+    .left h1{
+        font-size: 2.2rem;
+    }
+    
+    .right{
+        height: 200px;
+    }
+} */
